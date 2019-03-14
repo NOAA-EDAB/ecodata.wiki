@@ -1,0 +1,1 @@
+![ecodata logo](https://github.com/NOAA-EDAB/ecodata/blob/master/ecodata_logo.png)
