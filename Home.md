@@ -1,3 +1,1 @@
-`ecodata` is an R data package developed by the Ecosystems Dynamics and Assessment Branch of the Northeast Fisheries Science Center for versioned data used in ecosystem reporting ([SOE](https://github.com/NOAA-EDAB/soe-mafmc)) and other projects in support of ecosystem-based fisheries management (EBFM; e.g., [ECSA](https://github.com/NOAA-EDAB/ecsa)). 
-
-[How to add new data](https://github.com/NOAA-EDAB/ecodata/wiki/Add-new-data)
+Empty
